@@ -1,0 +1,82 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Customer full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Customer email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Customer phone number"
+    },
+    "address": {
+      "type": "string",
+      "description": "Service address"
+    },
+    "vehicle_type": {
+      "type": "string",
+      "enum": [
+        "car",
+        "suv",
+        "truck"
+      ],
+      "description": "Type of vehicle"
+    },
+    "vehicle_make_model": {
+      "type": "string",
+      "description": "Vehicle make and model"
+    },
+    "package": {
+      "type": "string",
+      "enum": [
+        "standard_interior",
+        "standard_exterior",
+        "interior_exterior",
+        "full_package"
+      ],
+      "description": "Selected service package"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Requested service date"
+    },
+    "time": {
+      "type": "string",
+      "description": "Preferred time slot"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes or special requests"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Booking status"
+    },
+    "total_price": {
+      "type": "number",
+      "description": "Total estimated price"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "vehicle_type",
+    "package",
+    "date"
+  ]
+}
