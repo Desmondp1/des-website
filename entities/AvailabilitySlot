@@ -1,0 +1,36 @@
+{
+  "name": "AvailabilitySlot",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "The date of the slot (YYYY-MM-DD)"
+    },
+    "time": {
+      "type": "string",
+      "description": "The time of the slot (e.g. 9:00 AM)"
+    },
+    "is_available": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether this slot is open for booking"
+    },
+    "booked_by": {
+      "type": "string",
+      "description": "Customer name who booked this slot"
+    },
+    "booking_id": {
+      "type": "string",
+      "description": "Reference to the Booking record"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Admin notes for this slot"
+    }
+  },
+  "required": [
+    "date",
+    "time"
+  ]
+}
